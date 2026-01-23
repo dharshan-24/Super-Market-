@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="assets/logo.png" width="120" alt="Supermarket Project Logo"/>
-</p>
 
 <h1 align="center">🛒 Supermarket Web Application</h1>
 
@@ -49,21 +46,6 @@ It demonstrates:
 | **GitHub** | Version Control & Hosting |
 
 ---
-
-## 🖼️ Screenshots
-> Add screenshots inside: `assets/screenshots/`
-
-### ✅ Home Page
-![Home](assets/screenshots/home.png)
-
-### ✅ Products Page
-![Products](assets/screenshots/products.png)
-
-### ✅ Cart Page
-![Cart](assets/screenshots/cart.png)
-
-### ✅ Billing Page
-![Billing](assets/screenshots/billing.png)
 
 ---
 
@@ -120,8 +102,5 @@ I built a Supermarket web application using HTML, CSS, and JavaScript.
 ✅ Billing summary page
 ✅ Responsive design
 
-🛠 Tech Stack: HTML | CSS | JavaScript
 
-🔗 GitHub Repo: https://github.com/your-username/supermarket-project
-🔗 Live Demo: https://your-username.github.io/superm
 
